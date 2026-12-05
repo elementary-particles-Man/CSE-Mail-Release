@@ -701,3 +701,17 @@ TUFF-CSE-Mailは、そのための開発です。
 ### `CSE-Mail-Windows-x64.zip`
 - **SHA-512**: `fb5d12c2811dd666fb77d93c73e4756b36d09512b15f7c9ac63aef8b656e1d253e91880e4020eac70b261c0ac8c69c397eb71f8ccaf3d7ec65e72714ecb02120`
 - **SHA3-512**: `a424ce0122e24a7729bf664d1cd16232b3767b7ea8c7fe058098d8e492e84a18d6c4c6c60f15073dbdb5acfa59bdd787760af1a561c90ebfb95b20c065e2dc5e`
+
+## Download & Installation (Quick Start)
+
+1. Download `CSE-Mail-Linux-x86_64.zip` or `CSE-Mail-Windows-x64.zip` from this repository.
+2. Verify the downloaded ZIP against the `SHA-512` / `SHA3-512` checksums listed above.
+3. Extract the ZIP and verify internal binaries with `SHA512SUMS` / `SHA3-512SUMS`.
+4. Prepare `SEED.txt` (32-digit hex), local media directory, key USB directory, and `expected.bin`, then run `cse-install` (or `cse-install.exe`).
+
+## ダウンロード・インストール手順（クイックスタート）
+
+1. 本リポジトリのページから `CSE-Mail-Linux-x86_64.zip` または `CSE-Mail-Windows-x64.zip` をダウンロードします。
+2. ダウンロードした ZIP のハッシュ値を上記の `SHA-512` / `SHA3-512` と照合します。
+3. ZIP を展開し、同梱の `SHA512SUMS` / `SHA3-512SUMS` でバイナリの完全性を確認します。
+4. `SEED.txt`（32桁16進数）、ローカル保存先、鍵 USB マウント先、`expected.bin` を用意し、`cse-install`（Windows は `cse-install.exe`）を実行します。
