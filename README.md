@@ -691,27 +691,3 @@ TUFF-CSE-Mailは、そのための開発です。
 上記技術評価は2026年12月3日のAI活用評価Rev.2とその後の設計リファインに基づきます。数値モデルは量子回路の実測、形式的安全性証明、政府認定を意味しません。現行設計はSEED128、製品バージョン別通信鍵導出、実行ファイルの二重ハッシュ必須照合、鍵USB物理認証を含みます。製品全体の実装・対象OS実機受入・正式ZIPの実測ハッシュ値確定後に公開し、ユーザーズガイドを実操作に合わせて最終化します。
 
 ---
-
-## Release Checksums / 配布ZIPハッシュ値
-
-### `CSE-Mail-Linux-x86_64.zip`
-- **SHA-512**: `9510606a5145d32f0c9eb394c50225bb89f51d67eadb1ee4712c3080f46468a269167c9da2ee2d1be8fd48f1c3c9aa1fc65621e7677ea7f1e85209b140f22731`
-- **SHA3-512**: `293c86a766e1d9b4c26bb51c3d059fb7c5da8579c254c4c017b3301c392274560f2801df4634eb8300d12ca639314fe414a1179267ae815b7d1c49fca41715aa`
-
-### `CSE-Mail-Windows-x64.zip`
-- **SHA-512**: `fb5d12c2811dd666fb77d93c73e4756b36d09512b15f7c9ac63aef8b656e1d253e91880e4020eac70b261c0ac8c69c397eb71f8ccaf3d7ec65e72714ecb02120`
-- **SHA3-512**: `a424ce0122e24a7729bf664d1cd16232b3767b7ea8c7fe058098d8e492e84a18d6c4c6c60f15073dbdb5acfa59bdd787760af1a561c90ebfb95b20c065e2dc5e`
-
-## Download & Installation (Quick Start)
-
-1. Download `CSE-Mail-Linux-x86_64.zip` or `CSE-Mail-Windows-x64.zip` from this repository.
-2. Verify the downloaded ZIP against the `SHA-512` / `SHA3-512` checksums listed above.
-3. Extract the ZIP and verify internal binaries with `SHA512SUMS` / `SHA3-512SUMS`.
-4. Prepare `SEED.txt` (32-digit hex), local media directory, key USB directory, and `expected.bin`, then run `cse-install` (or `cse-install.exe`).
-
-## ダウンロード・インストール手順（クイックスタート）
-
-1. 本リポジトリのページから `CSE-Mail-Linux-x86_64.zip` または `CSE-Mail-Windows-x64.zip` をダウンロードします。
-2. ダウンロードした ZIP のハッシュ値を上記の `SHA-512` / `SHA3-512` と照合します。
-3. ZIP を展開し、同梱の `SHA512SUMS` / `SHA3-512SUMS` でバイナリの完全性を確認します。
-4. `SEED.txt`（32桁16進数）、ローカル保存先、鍵 USB マウント先、`expected.bin` を用意し、`cse-install`（Windows は `cse-install.exe`）を実行します。
