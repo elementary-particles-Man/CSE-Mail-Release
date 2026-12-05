@@ -12,7 +12,7 @@ CSE-Mail is a standalone application designed to protect sensitive files on exis
 
 ### Release status
 
-The Linux x86_64 package below is a local-acceptance candidate. It is published so operators can perform the real USB and protected-runtime acceptance tests. It is not yet a generally approved production release: physical USB, protected execution and installer acceptance remain operator tests. Development source and unrelated test binaries are not distributed here.
+No usable production or acceptance package is currently published. A previously published Linux candidate was withdrawn because the Installer/Protected runtime path was not complete. Development source and test binaries are not distributed here.
 
 ### 1. Download and verify
 
@@ -21,9 +21,7 @@ The following table will contain the **exact file name and SHA-512 checksum of e
 | OS / architecture | Product version | ZIP | SHA-512 |
 |---|---|---|---|
 | Windows x64 | Not released | — | — |
-| Linux x86_64 | Local acceptance candidate | [CSE-Mail-Linux-x86_64.zip](CSE-Mail-Linux-x86_64.zip) | `34263d871f2bbfcf16d808a59eff8ea59d07230c27ddd98c53dcd8d8b9a730aeebb2db0e4e07423255fd22cb39de85d18b2dfaa8c4a48b00395a4b47a7ff2007` |
-
-The Linux package is for acceptance testing only. Do not treat a successful download or checksum verification as proof of USB authentication, protected execution, or production readiness.
+| Linux x86_64 | Not released | — | — |
 
 Download the ZIP for your OS from this official repository. **Before opening or running anything, compare its SHA-512 with the corresponding value above.** CSE-Mail, a SEED and a key USB are not needed for this check.
 
