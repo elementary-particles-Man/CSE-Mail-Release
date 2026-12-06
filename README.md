@@ -48,8 +48,8 @@ Prepare an OS and hardware supported by the official release, an approved key US
 1. Extract the verified ZIP into a working folder.
 2. If you are creating a new organization/group, start the Installer with no SEED.txt. It displays a randomly generated SEED and exits without installing.
 3. Save the displayed SEED alone into SEED.txt in the installation working folder. Keep a separate original in a secure location under the organization's administrator's control.
-4. Start the Installer again. Compare the displayed SEED with the original and explicitly approve it only when identical.
-5. Follow the key USB instructions: start with the USB disconnected, insert it when asked, allow authentication and setup, eject it when asked, then physically remove it. Wait for successful completion before using CSE-Mail.
+4. Check that the SEED.txt working copy matches the safely stored original, then start the Installer again. The Installer validates the SEED automatically; no YES input is required.
+5. Connect the USB drive you intend to use as your key, if it is not already connected. The Installer selects a single eligible drive automatically; if several are available, select the intended drive. It verifies the setup and safely unmounts the selected drive automatically. Wait for the installation success message. There is no need to unplug and reinsert the drive during installation.
 
 **Never forget this SEED.** It is a 128-bit value shown as eight groups of four hexadecimal characters. The Installer ignores separators and accepts uppercase/lowercase hexadecimal; exactly 32 hexadecimal characters must remain. Do not add explanatory text to SEED.txt. The Installer removes the installation working copy after successful installation. The administrator's separate original must remain safe.
 
@@ -78,7 +78,7 @@ The initial ZIP verification is independent of CSE-Mail. The Installer must then
 
 The SEED identifies an organization for reproducible installation. The product version also determines a common communication derivation input, which is combined with the group identity. Neither is the endpoint's independently generated true keys. Only matching group installations and matching product versions can complete the initial CSE connection; the protected session and authenticated peer key exchange are separate from ordinary copying of ciphertext files.
 
-A key USB is not a password prompt or an always-connected accessory. The required sequence is physical absence, request and fresh insertion, authentication and acquisition, eject wait, then confirmation of physical removal. Independent Decode and Export require their own authorized path; the authenticated resident service may continue its own authorized operations after the USB has been removed.
+Installation and everyday authorization are distinct. The Installer accepts a connected key USB and completes after safe unmount. The current everyday authorization sequence is physical absence, request and fresh insertion, authentication and acquisition, eject wait, then confirmation of physical removal. Independent Decode and Export require their own authorized path; the authenticated resident service may continue its own authorized operations after the USB has been removed.
 
 ### Technical background and design objectives
 
@@ -390,8 +390,8 @@ sha512sum -- "YOUR-DOWNLOADED-FILE.zip"
 1. 照合済みZIPを作業フォルダに展開します。
 2. 新しい組織・グループを作る場合は、SEED.txtがない状態でInstallerを一度起動します。ランダムなSEEDが表示され、インストールせず終了します。
 3. 表示されたSEEDだけを作業フォルダのSEED.txtにそのまま保存します。組織管理者が安全に保管する別の原本も必ず用意してください。
-4. Installerをもう一度起動します。表示されたSEEDを原本と照合し、正しい場合だけ明示承認してください。
-5. 鍵USBの案内に従います。未挿入から開始し、要求後に挿入、照合・必要情報取得、イジェクト要求、物理抜去確認の順です。正常完了を確認してからCSE-Mailを使います。
+4. 作業用SEED.txtが安全に保管した原本と一致することを確認し、Installerをもう一度起動します。Installerが自動で検証するため、YES／はいの入力は不要です。
+5. 鍵にするUSBメモリを接続してください。接続済みならそのままで構いません。候補が1台なら自動選択し、複数ある場合は鍵にするUSBを選んでください。導入内容の検証と安全な取り外し処理は自動で行われます。導入途中の抜き差しは不要です。正常完了の案内を確認してください。
 
 **このSEEDを絶対に忘れないでください。** 128bit、16進4文字×8群で表示されます。区切り文字や大文字・小文字は気にしなくて構いません。16進文字は合計32文字です。SEED.txtに説明文は書かないでください。正常導入後、作業用SEED.txtは無効化されます。管理者保管の別原本は残してください。
 
@@ -420,7 +420,7 @@ ZIPや実行ファイルの照合に失敗したら作業を中止し、正式�
 
 SEEDは組織を識別し再導入時の組織情報を再現するためのものです。製品バージョンから決定論生成される共通通信材料を組織識別情報と組み合わせますが、端末固有の真鍵とは別系統です。初回のCSE間接続は同一SEED・同一製品バージョンに限られ、Protected内の接続鍵合意と正規相手鍵束交換を経ます。暗号文を単にコピーすることとは異なります。
 
-鍵USBは単なるパスワード入力装置でも、挿しっぱなしの付属品でもありません。物理未挿入確認、差し込み要求と新規挿入、照合と必要情報取得、イジェクト待ち、物理抜去確認という共通順序で認証します。独立DecodeとExportはそれぞれ正規認証を必要とし、認証済み常駐サービスは抜去後も認可された範囲で処理を継続できます。
+導入と日常の鍵認証は別の手順です。Installerは接続済みの鍵USBを利用でき、安全なアンマウントで導入を完了します。現行の日常運用は物理未挿入確認、差し込み要求と新規挿入、照合と必要情報取得、イジェクト待ち、物理抜去確認の順序で認証します。独立DecodeとExportはそれぞれ正規認証を必要とし、認証済み常駐サービスは抜去後も認可された範囲で処理を継続できます。
 
 ### 技術的背景と設計目標
 
