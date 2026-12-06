@@ -12,16 +12,16 @@ CSE-Mail is a standalone application designed to protect sensitive files on exis
 
 ### Release status
 
-No usable production or acceptance package is currently published. A previously published Linux candidate was withdrawn because the Installer/Protected runtime path was not complete. Development source and test binaries are not distributed here.
+**CSE-Mail 0.1.0 for Linux x86_64 (`v0.1.0-linux`)** is published on [GitHub Releases](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/tag/v0.1.0-linux) (`LinuxCmgDumpResistant` via `--protection-profile=linux-cmg`). Multi-host peer-to-peer hardware testing (`GA-07` / `GA-09`) is managed as a separate phase. Windows x64 is not released yet. Development source and test binaries are not distributed here.
 
 ### 1. Download and verify
-
-The following table will contain the **exact file name and SHA-512 checksum of each official ZIP** when that release is approved. A checksum is a digital fingerprint of a file.
 
 | OS / architecture | Product version | ZIP | SHA-512 |
 |---|---|---|---|
 | Windows x64 | Not released | — | — |
-| Linux x86_64 | Not released | — | — |
+| Linux x86_64 | `0.1.0` (`v0.1.0-linux`) | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip) (`2,197,363` bytes) | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
+
+- **Linux x86_64 ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
 
 Download the ZIP for your OS from this official repository. **Before opening or running anything, compare its SHA-512 with the corresponding value above.** CSE-Mail, a SEED and a key USB are not needed for this check.
 
@@ -354,16 +354,16 @@ CSE-MailはWindows／Linux上で機密ファイルを保護する独立アプリ
 
 ### 公開状況
 
-現時点では正式版ZIPは未公開です。本リポジトリは正式実行バイナリ、README、ライセンスの公開専用です。開発ソースや試験用バイナリは公開しません。未検証の開発版を重要データに使用しないでください。以下は正式版に向けた操作案内であり、現在の機能提供を宣言するものではありません。
+**CSE-Mail 0.1.0 Linux x86_64 版（`v0.1.0-linux`）** を [GitHub Release](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/tag/v0.1.0-linux) で一般公開しています（`--protection-profile=linux-cmg` / `LinuxCmgDumpResistant` モード）。対向端末間の実機通信試験（`GA-07` / `GA-09`）は別工程として管理しています。Windows x64 版は未公開です。開発ソースや試験用バイナリは公開しません。
 
 ### 1. ダウンロードして確認する
-
-正式公開時に、以下へ**各ZIPの正確なファイル名とSHA-512**を掲載します。SHA-512はファイルの指紋に相当する確認値です。
 
 | OS / アーキテクチャ | 製品バージョン | ZIP | SHA-512 |
 |---|---|---|---|
 | Windows x64 | 未公開 | — | — |
-| Linux x86_64 | 未公開 | — | — |
+| Linux x86_64 | `0.1.0`（`v0.1.0-linux`） | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip)（`2,197,363` bytes） | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
+
+- **Linux x86_64 ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
 
 この正式リポジトリからご利用のOSに対応するZIPをダウンロードしてください。**展開・実行する前に、ZIPのSHA-512を上表と目視で照合してください。** CSE-Mail、SEED、鍵USBは不要です。
 
