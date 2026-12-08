@@ -12,16 +12,21 @@ CSE-Mail is a standalone application designed to protect sensitive files on exis
 
 ### Release status
 
-**CSE-Mail 0.1.0 for Linux x86_64 (`v0.1.0-linux`)** is published on [GitHub Releases](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/tag/v0.1.0-linux) (`LinuxCmgDumpResistant` via `--protection-profile=linux-cmg`). Multi-host peer-to-peer hardware testing (`GA-07` / `GA-09`) is managed as a separate phase. Windows x64 is not released yet. Development source and test binaries are not distributed here.
+**CSE-Mail 0.1.0 for Windows x64** (`CSE-Mail-0.1.0-windows-x64.zip`, `cse-mail.exe` from `c1e6d7f` / `cse-install.exe` from `4aca9a1`) and **Linux x86_64** (updated `CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip` from `4aca9a1`, plus the preserved original `v0.1.0-linux` `CSE-Mail-0.1.0-linux-x86_64.zip`) are published in this repository. Multi-host peer-to-peer hardware testing (`GA-07` / `GA-09`), large-file performance improvements, and COSM-GPGPU integration are managed as subsequent phases. Development source, secret keys, and test binaries are not distributed here.
 
 ### 1. Download and verify
 
 | OS / architecture | Product version | ZIP | SHA-512 |
 |---|---|---|---|
-| Windows x64 | Not released | — | — |
-| Linux x86_64 | `0.1.0` (`v0.1.0-linux`) | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip) (`2,197,363` bytes) | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
+| Windows x64 | `0.1.0` (`c1e6d7f` / `4aca9a1`) | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-windows-x64.zip) (`3,166,527` bytes) | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
+| Linux x86_64 (updated) | `0.1.0` (`4aca9a1`) | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip) (`2,152,658` bytes) | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
+| Linux x86_64 (original preserved) | `0.1.0` (`v0.1.0-linux`) | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip) (`2,197,363` bytes) | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
 
-- **Linux x86_64 ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
+- **Windows x64 ZIP SHA3-512**: `708f2e84b5995c65ffa56cb00019000e0651530dc679d2a26e6e963165db07bf6a1fe72a4a0b5d90eb4df3ff00b9d9518827823b3448f348bd0663343abc024b`
+- **Linux x86_64 (`4aca9a1`) ZIP SHA3-512**: `268e6fe6a309ccfc36aa0486fb9bec291d5c524d25508f36c0f3180635e31d913e849a129b5f6488d5cf1a9316131c3ef4aa13aecc4abaac61e2054c15a0dda0`
+- **Linux x86_64 (`v0.1.0-linux`, preserved) ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
+
+> **Windows execution, VBS signing, and verification status (observed results):** Windows x64 requires 64-bit Windows with VBS enabled and WinFsp installed for the managed-volume resident service (`TUFF-CSE-Mail`). Windows binaries (`cse-install.exe`, `cse-mail.exe`, and embedded `tuff_cse_vbs_enclave.dll`) are Authenticode-signed with the THP Labs certificate (`CN=THP Labs VBS Enclave Test 2026-12-06`, thumbprint `56E8EC228F501B926BC9ABF4D49DCC1CC2E299BC`), not a Microsoft commercial CA certificate; Windows hosts that do not explicitly trust this THP Labs root will show publisher warnings and restrict VBS enclave loading. Verified PASS on this release: `signtool verify /pa /all /ph /v` (0 warnings, 0 errors), `SHA512SUMS` / `SHA3-512SUMS`, fixed-root formal `CSEEXP02.bin` verification, WinFsp 100M READ/WRITE + 10,000 child-process RW stress tests (`8742901`), Installer unit tests (12/12), and isolated Installer GUI flow tests. **Observed limitation (not claimed as passed):** in live isolated VBS provisioning probe on the test host, `cse-mail.exe` (`c1e6d7f`) embeds the pre-`735485f` enclave DLL (`2,439,680` bytes) while `cse-install.exe` (`4aca9a1`) embeds the post-`735485f` enclave DLL (`2,489,232` bytes), and live `VBS provision_sealed_expected_measurement` / production key-USB service activation has not passed end-to-end on this binary pair.
 
 Download the ZIP for your OS from this official repository. **Before opening or running anything, compare its SHA-512 with the corresponding value above.** CSE-Mail, a SEED and a key USB are not needed for this check.
 
@@ -46,9 +51,9 @@ Prepare an OS and hardware supported by the official release, an approved key US
 ### 3. Install for the first time
 
 1. Extract the verified ZIP into a working folder.
-2. If you are creating a new organization/group, start the Installer with no SEED.txt. It displays a randomly generated SEED and exits without installing.
-3. Save the displayed SEED alone into SEED.txt in the installation working folder. Keep a separate original in a secure location under the organization's administrator's control.
-4. Check that the SEED.txt working copy matches the safely stored original, then start the Installer again. The Installer validates the SEED automatically; no YES input is required.
+2. **Windows (GUI Installer):** Double-click `cse-install.exe` from Explorer. If `SEED.txt` is absent (administrator first-time setup), the GUI displays a CSPRNG-generated 128-bit SEED, asks to confirm creation, then displays a red warning requiring the first 2 and last 2 hex characters before creating `SEED.txt` (retained for the administrator after installation). If `SEED.txt` is already present (general user or reinstall), the generation dialog is skipped and the working copy is overwritten and removed only after successful installation and SCM service verification.
+3. **Linux (CLI Installer):** If `SEED.txt` is absent, `cse-install` prints a generated SEED and exits without installing. Save the SEED alone into `SEED.txt` (keeping a separate offline administrator original) and re-run `cse-install`.
+4. Approve UAC on Windows when prompted to stage the verified `cse-mail.exe` and `CSEEXP02.bin` into `C:\Program Files\CSE-Mail\` and register/start `TUFF-CSE-Mail`.
 5. Connect the USB drive you intend to use as your key, if it is not already connected. The Installer selects a single eligible drive automatically; if several are available, select the intended drive. It verifies the setup and safely unmounts the selected drive automatically. Wait for the installation success message. There is no need to unplug and reinsert the drive during installation.
 
 **Never forget this SEED.** It is a 128-bit value shown as eight groups of four hexadecimal characters. The Installer ignores separators and accepts uppercase/lowercase hexadecimal; exactly 32 hexadecimal characters must remain. Do not add explanatory text to SEED.txt. The Installer removes the installation working copy after successful installation. The administrator's separate original must remain safe.
@@ -354,16 +359,21 @@ CSE-MailはWindows／Linux上で機密ファイルを保護する独立アプリ
 
 ### 公開状況
 
-**CSE-Mail 0.1.0 Linux x86_64 版（`v0.1.0-linux`）** を [GitHub Release](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/tag/v0.1.0-linux) で一般公開しています（`--protection-profile=linux-cmg` / `LinuxCmgDumpResistant` モード）。対向端末間の実機通信試験（`GA-07` / `GA-09`）は別工程として管理しています。Windows x64 版は未公開です。開発ソースや試験用バイナリは公開しません。
+**CSE-Mail 0.1.0 Windows x64 版**（`CSE-Mail-0.1.0-windows-x64.zip`、`cse-mail.exe`: `c1e6d7f` / `cse-install.exe`: `4aca9a1`）および **Linux x86_64 版**（後続修正反映済みの `CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`、ならびに既存の `v0.1.0-linux` `CSE-Mail-0.1.0-linux-x86_64.zip` を保全）を本リポジトリで公開しています。対向端末間の実機通信試験（`GA-07` / `GA-09`）、大容量ファイル性能改善、COSM-GPGPU連携は次回以降の工程です。開発ソース・秘密鍵・試験用バイナリは公開しません。
 
 ### 1. ダウンロードして確認する
 
 | OS / アーキテクチャ | 製品バージョン | ZIP | SHA-512 |
 |---|---|---|---|
-| Windows x64 | 未公開 | — | — |
-| Linux x86_64 | `0.1.0`（`v0.1.0-linux`） | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip)（`2,197,363` bytes） | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
+| Windows x64 | `0.1.0`（`c1e6d7f` / `4aca9a1`） | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-windows-x64.zip)（`3,166,527` bytes） | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
+| Linux x86_64（最新修正版） | `0.1.0`（`4aca9a1`） | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip)（`2,152,658` bytes） | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
+| Linux x86_64（既存公開版・保全） | `0.1.0`（`v0.1.0-linux`） | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip)（`2,197,363` bytes） | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
 
-- **Linux x86_64 ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
+- **Windows x64 ZIP SHA3-512**: `708f2e84b5995c65ffa56cb00019000e0651530dc679d2a26e6e963165db07bf6a1fe72a4a0b5d90eb4df3ff00b9d9518827823b3448f348bd0663343abc024b`
+- **Linux x86_64（`4aca9a1`）ZIP SHA3-512**: `268e6fe6a309ccfc36aa0486fb9bec291d5c524d25508f36c0f3180635e31d913e849a129b5f6488d5cf1a9316131c3ef4aa13aecc4abaac61e2054c15a0dda0`
+- **Linux x86_64（`v0.1.0-linux`・既存保全）ZIP SHA3-512**: `fd0eb4910eeed973c770df689429973f669bc179981795a19814d1588dd97a02befa3f0d741ca8841513676f4ab6f1ba274139bf132fcfdeeb0f1d3f061a31a2`
+
+> **Windows固有の実行条件・VBS署名条件・実測状況：** Windows x64 版は VBS 有効な 64bit Windows および WinFsp（管理ボリューム常駐サービス `TUFF-CSE-Mail` 用）が必要です。実行ファイル（`cse-install.exe`、`cse-mail.exe`、内蔵 `tuff_cse_vbs_enclave.dll`）は Microsoft 商用認証局ではなく THP Labs 証明書（`CN=THP Labs VBS Enclave Test 2026-12-06` / サムプリント `56E8EC228F501B926BC9ABF4D49DCC1CC2E299BC`）で署名しています。当該 THP Labs ルート証明書を信頼登録していない Windows 環境では発行元警告や VBS Enclave 読込制限が発生します。確認済みPASS項目：`signtool verify /pa /all /ph /v`（警告0・エラー0）、`SHA512SUMS`/`SHA3-512SUMS`、固定信頼根による正式 `CSEEXP02.bin` 独立照合、WinFsp 1億回READ/WRITEおよび実子プロセス10,000件負荷試験（`8742901`）、Installer単体試験（12/12）、隔離GUI遷移試験。**未成立事項（成立済みとは扱いません）：** 隔離実機プローブにおいて `cse-mail.exe`（`c1e6d7f`）内蔵の VBS Enclave DLL（`2,439,680` bytes、pre-`735485f`）と `cse-install.exe`（`4aca9a1`）内蔵の VBS Enclave DLL（`2,489,232` bytes、post-`735485f`）の差異等により実VBS `provision_sealed_expected_measurement` による128B封印・実鍵USB経由の本番常駐サービス起動は本ペアでは未成立です。
 
 この正式リポジトリからご利用のOSに対応するZIPをダウンロードしてください。**展開・実行する前に、ZIPのSHA-512を上表と目視で照合してください。** CSE-Mail、SEED、鍵USBは不要です。
 
@@ -388,9 +398,9 @@ sha512sum -- "YOUR-DOWNLOADED-FILE.zip"
 ### 3. 初めてインストールする
 
 1. 照合済みZIPを作業フォルダに展開します。
-2. 新しい組織・グループを作る場合は、SEED.txtがない状態でInstallerを一度起動します。ランダムなSEEDが表示され、インストールせず終了します。
-3. 表示されたSEEDだけを作業フォルダのSEED.txtにそのまま保存します。組織管理者が安全に保管する別の原本も必ず用意してください。
-4. 作業用SEED.txtが安全に保管した原本と一致することを確認し、Installerをもう一度起動します。Installerが自動で検証するため、YES／はいの入力は不要です。
+2. **Windows（GUI Installer）**：Explorer から `cse-install.exe` をダブルクリックして起動します。`SEED.txt` がない初回導入（情シス・管理者端末）では、CSPRNG生成の128bit SEEDを確認表示したのち、赤色警告画面で先頭2文字・末尾2文字の一致確認を経て `SEED.txt` を作成します（導入後も管理者原本として保持されます）。起動時から `SEED.txt` がある一般利用者導入・再導入では生成画面をスキップし、導入およびSCM常駐サービス稼働確認の成功後に作業コピーを上書き削除します。
+3. **Linux（CLI Installer）**：`SEED.txt` がない状態で `cse-install` を起動すると生成SEEDを表示して終了します。SEEDのみを `SEED.txt` に保存し（管理者原本を別途保管）、再度 `cse-install` を実行します。
+4. Windows では UAC 昇格を許可し、検証済み `cse-mail.exe` と `CSEEXP02.bin` の `C:\Program Files\CSE-Mail\` への配備／更新および `TUFF-CSE-Mail` 常駐サービスの登録・起動を完了させます。
 5. 鍵にするUSBメモリを接続してください。接続済みならそのままで構いません。候補が1台なら自動選択し、複数ある場合は鍵にするUSBを選んでください。導入内容の検証と安全な取り外し処理は自動で行われます。導入途中の抜き差しは不要です。正常完了の案内を確認してください。
 
 **このSEEDを絶対に忘れないでください。** 128bit、16進4文字×8群で表示されます。区切り文字や大文字・小文字は気にしなくて構いません。16進文字は合計32文字です。SEED.txtに説明文は書かないでください。正常導入後、作業用SEED.txtは無効化されます。管理者保管の別原本は残してください。
