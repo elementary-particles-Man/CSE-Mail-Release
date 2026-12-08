@@ -18,8 +18,8 @@ CSE-Mail is a standalone application designed to protect sensitive files on exis
 
 | OS / architecture | Product version | ZIP | SHA-512 |
 |---|---|---|---|
-| Windows x64 | `0.1.0` (`c1e6d7f` / `4aca9a1`) | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-windows-x64.zip) (`3,166,527` bytes) | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
-| Linux x86_64 (updated) | `0.1.0` (`4aca9a1`) | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip) (`2,152,658` bytes) | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
+| Windows x64 | `0.1.0` (`c1e6d7f` / `4aca9a1`) | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-windows/CSE-Mail-0.1.0-windows-x64.zip) (`3,166,527` bytes) | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
+| Linux x86_64 (updated) | `0.1.0` (`4aca9a1`) | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux-4aca9a1/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip) (`2,152,658` bytes) | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
 | Linux x86_64 (original preserved) | `0.1.0` (`v0.1.0-linux`) | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip) (`2,197,363` bytes) | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
 
 - **Windows x64 ZIP SHA3-512**: `708f2e84b5995c65ffa56cb00019000e0651530dc679d2a26e6e963165db07bf6a1fe72a4a0b5d90eb4df3ff00b9d9518827823b3448f348bd0663343abc024b`
@@ -365,8 +365,8 @@ CSE-MailはWindows／Linux上で機密ファイルを保護する独立アプリ
 
 | OS / アーキテクチャ | 製品バージョン | ZIP | SHA-512 |
 |---|---|---|---|
-| Windows x64 | `0.1.0`（`c1e6d7f` / `4aca9a1`） | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-windows-x64.zip)（`3,166,527` bytes） | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
-| Linux x86_64（最新修正版） | `0.1.0`（`4aca9a1`） | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/raw/main/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip)（`2,152,658` bytes） | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
+| Windows x64 | `0.1.0`（`c1e6d7f` / `4aca9a1`） | [`CSE-Mail-0.1.0-windows-x64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-windows/CSE-Mail-0.1.0-windows-x64.zip)（`3,166,527` bytes） | `fe5ff2c12bfcfccf3a74a60f92caf93f805263662b0975f4f7367b34b0e37a141eca44f86da3062f84ad1cdbebc9abe66d839e95436e90847b9547c242da8436` |
+| Linux x86_64（最新修正版） | `0.1.0`（`4aca9a1`） | [`CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux-4aca9a1/CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip)（`2,152,658` bytes） | `4ee8018c7696de453a3499572262dd7dec71bd2ed03378da824934c4d3b8ac6ab3b66deeb2a1d83f8ca482c7269d90fe8e51621bfc35a0adeb2db0307965c17d` |
 | Linux x86_64（既存公開版・保全） | `0.1.0`（`v0.1.0-linux`） | [`CSE-Mail-0.1.0-linux-x86_64.zip`](https://github.com/elementary-particles-Man/CSE-Mail-Release/releases/download/v0.1.0-linux/CSE-Mail-0.1.0-linux-x86_64.zip)（`2,197,363` bytes） | `55c8677ed82e8dc21027371a749d22fa39e5241e4217f38b9450caba85cd48ca636e6bfe1e403d0d8a8a357fdcb448fff2f9c763e7ee737cb7ec3a7b96b775fe` |
 
 - **Windows x64 ZIP SHA3-512**: `708f2e84b5995c65ffa56cb00019000e0651530dc679d2a26e6e963165db07bf6a1fe72a4a0b5d90eb4df3ff00b9d9518827823b3448f348bd0663343abc024b`
