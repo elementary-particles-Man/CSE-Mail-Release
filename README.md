@@ -12,6 +12,8 @@ CSE-Mail is a standalone application designed to protect sensitive files on exis
 
 ### Release status
 
+**Experimental release: currently being refined, with a focus on the UI.**
+
 **CSE-Mail 0.1.0 for Windows x64** (`CSE-Mail-0.1.0-windows-x64.zip`, `cse-mail.exe` from `c1e6d7f` / `cse-install.exe` from `4aca9a1`) and **Linux x86_64** (updated `CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip` from `4aca9a1`, plus the preserved original `v0.1.0-linux` `CSE-Mail-0.1.0-linux-x86_64.zip`) are published in this repository. Multi-host peer-to-peer hardware testing (`GA-07` / `GA-09`), large-file performance improvements, and COSM-GPGPU integration are managed as subsequent phases. Development source, secret keys, and test binaries are not distributed here.
 
 ### 1. Download and verify
@@ -147,6 +149,8 @@ The current chain-selection design applies a deterministic final shuffle to all 
 For a generic exhaustive-key-search model, the attacker must evaluate the candidate-dependent chain and associated key derivation instead of simply testing a candidate against one fixed AES operation. More efficient cryptanalytic strategies remain legitimate subjects of analysis.
 
 ### Cryptographic strength assessment
+
+Supplemental evaluation report (December 2026, evaluation commit `b460347`): [COSM-CSE Cryptanalysis Resistance Evaluation Report](COSM-CSE%20Cryptanalysis%20Resistance%20Evaluation%20Report.md). The report describes its evaluation scope and limitations.
 
 An AI-assisted deep-research review, *TUFF-CSE-Mail Cryptographic Strength and Implementation Comprehensive Assessment*, Rev.2 (December 3, 2026), assessed the architecture using the consolidated implementation source and subsequent code-specific corrections.
 
@@ -359,6 +363,8 @@ CSE-MailはWindows／Linux上で機密ファイルを保護する独立アプリ
 
 ### 公開状況
 
+**試験的リリース：現在UI中心に仕上げ中**
+
 **CSE-Mail 0.1.0 Windows x64 版**（`CSE-Mail-0.1.0-windows-x64.zip`、`cse-mail.exe`: `c1e6d7f` / `cse-install.exe`: `4aca9a1`）および **Linux x86_64 版**（後続修正反映済みの `CSE-Mail-0.1.0-linux-x86_64-4aca9a1.zip`、ならびに既存の `v0.1.0-linux` `CSE-Mail-0.1.0-linux-x86_64.zip` を保全）を本リポジトリで公開しています。対向端末間の実機通信試験（`GA-07` / `GA-09`）、大容量ファイル性能改善、COSM-GPGPU連携は次回以降の工程です。開発ソース・秘密鍵・試験用バイナリは公開しません。
 
 ### 1. ダウンロードして確認する
@@ -494,6 +500,8 @@ AES/ECC必須方式は選出後の8層全体を決定論的に再シャッフル
 一般的な総当たり探索モデルでは、攻撃者は固定された単一のAES演算だけでなく、鍵候補に依存するChainと層鍵導出を評価する必要があります。より効率的な暗号解析手法についても、検証対象として扱います。
 
 ### 暗号強度・耐解読性の評価
+
+追加評価報告書（2026年12月、評価対象コミット `b460347`）：[COSM-CSE Cryptanalysis Resistance Evaluation Report（英文）](COSM-CSE%20Cryptanalysis%20Resistance%20Evaluation%20Report.md)。評価範囲・未確認事項は報告書に記載しています。
 
 AIを活用したDeep Researchによる「TUFF-CSE-Mail暗号強度・実装包括評価」リファイン版Rev.2（2026年12月3日）では、統合実装ソースとその後の実コードに基づく訂正情報を用いて、CSEの暗号アーキテクチャを評価しています。
 
